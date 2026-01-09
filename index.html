@@ -1,0 +1,1135 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Département Informatique – IUT d’Aix-Marseille, site d’Arles</title>
+    <meta
+      name="description"
+      content="Site étudiant de présentation du département Informatique (BUT Informatique - parcours Réalisation d'applications) de l'IUT d'Aix‑Marseille, site d'Arles."
+    />
+    <!-- Bootstrap 5-->
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css" />
+    <!--css personnalisée-->
+    <link rel="stylesheet" href="css/index.css " />
+    <!-- Bibliothèque d'icônes Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.10.5/font/bootstrap-icons.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-custom fixed-top">
+        <div class="container">
+          <a class="navbar-brand" href="#accueil">
+            <div class="logo-iut">
+              <div
+                class="container d-flex justify-content-center justify-content-md-start"
+              >
+                <img
+                  src="imgs/Logo IUT couleurs.png"
+                  alt="Logo IUT d'Aix‑Marseille"
+                  style="height: 50px; width: auto; margin-right: 10px"
+                />
+              </div>
+            </div>
+          </a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Basculer la navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link active" href="#accueil">Accueil</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#formation">Formation</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#departement">Département</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#etudes">Organisation des études</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#etudes"
+                  id="etudesDropdown"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Programmes
+                </a>
+
+                <ul class="dropdown-menu" aria-labelledby="etudesDropdown">
+                  <li>
+                    <a class="dropdown-item" href="#programme-detaille-but1">
+                      BUT 1
+                    </a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#programme-detaille-but2">
+                      BUT 2
+                    </a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#programme-detaille-but3">
+                      BUT 3
+                    </a>
+                  </li>
+                </ul>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="#apres-but">Débouchés</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#infos-pratiques">Infos pratiques</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <div class="container" style="margin-top: 90px; scroll-margin-top: 90px">
+      <section id="accueil" class="presentationbut">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-lg-6 mb-4 mb-lg-0">
+              <div class="hero-badge">
+                BUT Informatique – Parcours Réalisation d’applications
+              </div>
+              <h1 class="hero-title">
+                Département Informatique – IUT d’Aix‑Marseille, site d’Arles
+              </h1>
+              <p class="hero-subtitle">
+                Une formation universitaire en 3 ans qui forme des
+                informaticiens généralistes, spécialistes de la conception, du
+                développement et de la validation d’applications, avec une
+                coloration imagerie numérique 2D / 3D.
+              </p>
+              <div class="d-flex flex-wrap gap-2">
+                <a
+                  href="#infos-pratiques"
+                  class="btn btn-outline-light candidate-btn"
+                >
+                  Candidater
+                </a>
+              </div>
+            </div>
+
+            <div class="col-lg-6">
+              <div class="competence">
+                <p
+                  class="mb-2"
+                  style="
+                    font-size: 0.85rem;
+                    text-transform: uppercase;
+                    color: #6c7a89;
+                  "
+                >
+                  Aperçu du BUT Informatique
+                </p>
+                <h2 style="font-size: 1.3rem; margin-bottom: 16px">
+                  Un diplôme national bac +3 en informatique
+                </h2>
+                <p style="font-size: 0.9rem; color: #6c7a89">
+                  Le BUT Informatique d’Arles forme des concepteurs-développeurs
+                  d’applications capables d’intervenir sur tout le cycle de vie
+                  d’un logiciel : analyse, conception, programmation, tests,
+                  déploiement et maintenance.
+                </p>
+                <div class="mb-2">
+                  <span class="points">3 ans</span>
+                  <span class="points"
+                    >Parcours A – Réalisation d’applications</span
+                  >
+                  <span class="points">Imagerie numérique 2D/3D</span>
+                </div>
+                <hr />
+                <p style="font-size: 0.85rem; margin-bottom: 4px">
+                  Points clés :
+                </p>
+                <ul class="mb-0" style="font-size: 0.85rem; padding-left: 18px">
+                  <li>
+                    6 compétences professionnelles évaluées à chaque semestre.
+                  </li>
+                  <li>
+                    Projets et SAÉ plaçant l’étudiant en situation
+                    professionnelle.
+                  </li>
+                  <li>
+                    Stages longs en 2<sup>e</sup> et 3<sup>e</sup> année,
+                    possible alternance.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="formation">
+        <div class="container">
+          <h2 class="section-title" style="background-color: #fed100">
+            La formation BUT Informatique
+          </h2>
+          <p class="section-subtitle">
+            Un diplôme professionnalisant, structuré autour de 6 compétences et
+            de nombreux projets, avec un parcours centré sur la réalisation
+            d’applications.
+          </p>
+
+          <!-- Cartes des 6 compétences principales -->
+          <div class="row g-4">
+            <!-- Compétence 1 -->
+            <div class="col-md-4">
+              <article class="card card-contenu h-100">
+                <div class="card-body">
+                  <div class="icon">
+                    <i class="bi bi-code-slash"></i>
+                  </div>
+                  <span
+                    class="tag"
+                    style="background-color: #009e73; color: #ffffff"
+                  >
+                    Compétence 1</span
+                  >
+                  <h5 class="card-title">
+                    Réaliser un développement d’application
+                  </h5>
+                  <p class="card-text">
+                    Développer des applications simples puis complètes, et se
+                    spécialiser sur différents supports (web, mobile, embarqué,
+                    IoT).
+                  </p>
+                </div>
+              </article>
+            </div>
+            <!-- Compétence 2 -->
+            <div class="col-md-4">
+              <article class="card card-contenu h-100">
+                <div class="card-body">
+                  <div class="icon">
+                    <i class="bi bi-speedometer2"></i>
+                  </div>
+                  <span
+                    class="tag"
+                    style="background-color: #1f63de; color: #ffffff"
+                    >Compétence 2</span
+                  >
+                  <h5 class="card-title">
+                    Optimiser des applications informatiques
+                  </h5>
+                  <p class="card-text">
+                    Appréhender, concevoir et sélectionner des algorithmes,
+                    analyser et optimiser les programmes pour résoudre un
+                    problème donné.
+                  </p>
+                </div>
+              </article>
+            </div>
+
+            <!-- Compétence 3 -->
+            <div class="col-md-4">
+              <article class="card card-contenu h-100">
+                <div class="card-body">
+                  <div class="icon">
+                    <i class="bi bi-hdd-network"></i>
+                  </div>
+                  <span
+                    class="tag"
+                    style="background-color: #fed100; color: #ffffff"
+                    >Compétence 3</span
+                  >
+                  <h5 class="card-title">
+                    Administrer des systèmes communicants
+                  </h5>
+                  <p class="card-text">
+                    Installer et configurer des postes de travail, déployer des
+                    services dans une architecture réseau et assurer le bon
+                    fonctionnement des systèmes informatiques.
+                  </p>
+                </div>
+              </article>
+            </div>
+
+            <!-- Compétence 4 -->
+            <div class="col-md-4">
+              <article class="card card-contenu h-100">
+                <div class="card-body">
+                  <div class="icon">
+                    <i class="bi bi-database"></i>
+                  </div>
+                  <span
+                    class="tag"
+                    style="background-color: #33ccff; color: #ffffff"
+                    >Compétence 4</span
+                  >
+                  <h5 class="card-title">Gérer des données de l’information</h5>
+                  <p class="card-text">
+                    Concevoir une base de données à partir d’un cahier des
+                    charges, optimiser les requêtes et mettre en œuvre la
+                    sécurité des données.
+                  </p>
+                </div>
+              </article>
+            </div>
+
+            <!-- Compétence 5 -->
+            <div class="col-md-4">
+              <article class="card card-contenu h-100">
+                <div class="card-body">
+                  <div class="icon">
+                    <i class="bi bi-kanban"></i>
+                  </div>
+                  <span
+                    class="tag"
+                    style="background-color: #61158a; color: #ffffff"
+                    >Compétence 5</span
+                  >
+                  <h5 class="card-title">Conduire un projet informatique</h5>
+                  <p class="card-text">
+                    Identifier les besoins métiers, appliquer une démarche de
+                    suivi de projet et coordonner les tâches d’une équipe.
+                  </p>
+                </div>
+              </article>
+            </div>
+
+            <!-- Compétence 6 -->
+            <div class="col-md-4">
+              <article class="card card-contenu h-100">
+                <div class="card-body">
+                  <div class="icon">
+                    <i class="bi bi-people"></i>
+                  </div>
+                  <span
+                    class="tag"
+                    style="background-color: #6c7a89; color: #ffffff"
+                    >Compétence 6</span
+                  >
+                  <h5 class="card-title">
+                    Travailler dans une équipe informatique
+                  </h5>
+                  <p class="card-text">
+                    Identifier ses aptitudes, situer son rôle, collaborer au
+                    sein d’une équipe puis, à terme, manager une équipe
+                    informatique.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="row g-4 mt-4">
+            <div class="col-md-4">
+              <article class="dureFormation">
+                <h5>
+                  <span
+                    class="dureeBadge"
+                    style="background-color: #fed100"
+                  ></span
+                  >Année 1 – Tronc commun
+                </h5>
+                <p>
+                  Fondamentaux en développement (C++, web), interfaces,
+                  architecture des ordinateurs, systèmes d’exploitation, bases
+                  de données, mathématiques discrètes, gestion, économie,
+                  communication et anglais.
+                </p>
+              </article>
+            </div>
+            <div class="col-md-4">
+              <article class="dureFormation">
+                <h5>
+                  <span
+                    class="dureeBadge"
+                    style="background-color: #61158a"
+                  ></span
+                  >Année 2 – Approfondissement
+                </h5>
+                <p>
+                  Programmation orientée objet, développement d’applications
+                  web, réseaux, exploitation de bases de données, graphes,
+                  statistiques et droit, avec un premier stage de 12 semaines en
+                  fin d’année.
+                </p>
+              </article>
+            </div>
+            <div class="col-md-4">
+              <article class="dureFormation">
+                <h5>
+                  <span
+                    class="dureeBadge"
+                    style="background-color: #009e73"
+                  ></span
+                  >Année 3 – Professionnalisation
+                </h5>
+                <p>
+                  Parcours Réalisation d’applications, développement avancé
+                  (web, mobile, qualité, programmation système, virtualisation,
+                  visualisation de données) et stage long de 14 semaines ou
+                  alternance.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="departement" class="bg-light">
+        <div class="container">
+          <h2 class="section-title" style="background-color: #61158a">
+            Le département Informatique d’Arles
+          </h2>
+          <p class="section-subtitle">
+            Une équipe pédagogique, administrative et technique dédiée, au sein
+            de l’IUT d’Aix-Marseille.
+          </p>
+
+          <div class="row g-4">
+            <!-- Équipe pédagogique -->
+            <div class="col-md-6">
+              <div class="info-box">
+                <div class="icon">
+                  <i class="bi bi-person-badge"></i>
+                </div>
+                <h5>Équipe pédagogique et responsabilités</h5>
+                <p>
+                  Le département Informatique d’Arles porte le BUT Informatique
+                  – parcours Réalisation d’applications (conception,
+                  développement, validation).
+                </p>
+                <ul>
+                  <li>Chef de département : M. Guilherme Dias da Fonseca.</li>
+                  <li>Assistante de département : Mme Pauline Gaston.</li>
+                  <li>
+                    Directeur des études 1<sup>re</sup> année : M. Sébastien
+                    Thon.
+                  </li>
+                  <li>
+                    Directeur des études 2<sup>e</sup> année : M. Ricardo Uribe
+                    Lobello.
+                  </li>
+                  <li>
+                    Directeur des études 3<sup>e</sup> année : M. Bruno
+                    Colombel.
+                  </li>
+                  <li>
+                    Responsable recrutement Parcoursup / stages : Mme Barbara
+                    Szafrajzen.
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Équipe administrative et technique -->
+            <div class="col-md-6">
+              <div class="info-box">
+                <div class="icon">
+                  <i class="bi bi-tools"></i>
+                </div>
+                <h5>Équipe administrative et technique</h5>
+                <p>
+                  Le fonctionnement du département s’appuie aussi sur une équipe
+                  administrative et technique dédiée.
+                </p>
+                <ul>
+                  <li>Scolarité :Mme Myriam Claveirolly.</li>
+                  <li>
+                    Communication / relations entreprises : Mme Nathalie
+                    Vallicari.
+                  </li>
+                  <li>
+                    Support informatique : M. David Boyer, M. Pedro Rodriguez.
+                  </li>
+                  <li>
+                    Maintenance, logistique, audiovisuel : M. Gaëtan Cousinet,
+                    M. Lionel Prost, M.Alain Gaillard.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section Organisation des études -->
+      <section id="etudes">
+        <div class="container">
+          <h2 class="section-title" style="background-color: #33ccff">
+            Organisation des études
+          </h2>
+          <p class="section-subtitle">
+            Cours, TD, TP, projets, SAÉ, stages et alternance structurent le
+            parcours.
+          </p>
+
+          <div class="row g-4">
+            <!-- Pédagogie / SAÉ -->
+            <div class="col-md-6">
+              <div class="info-box">
+                <div class="icon">
+                  <i class="bi bi-journal-code"></i>
+                </div>
+                <h5>Pédagogie, ressources et SAÉ</h5>
+                <p>
+                  La formation alterne cours magistraux (CM), travaux dirigés
+                  (TD) et travaux pratiques (TP) en petits groupes, pour environ
+                  2000 heures de cours sur les trois années.
+                </p>
+                <p>
+                  Les ressources apportent les connaissances, tandis que les
+                  situations d’apprentissage et d’évaluation (SAÉ) sont des
+                  projets qui mettent l’étudiant en situation professionnelle.
+                </p>
+                <p>
+                  En BUT1, on trouve par exemple les SAÉ d’implémentation, de
+                  comparaison d’algorithmes, de création de base de données, de
+                  gestion de projet et de travail en équipe.
+                </p>
+              </div>
+            </div>
+
+            <!-- Évaluation et progression -->
+            <div class="col-md-6">
+              <div class="info-box">
+                <div class="icon">
+                  <i class="bi bi-clipboard-check"></i>
+                </div>
+                <h5>Évaluation et progression</h5>
+                <p>
+                  Il n’y a pas de moyenne générale : chaque semestre donne six
+                  moyennes, une par compétence. Les unités d’enseignement sont
+                  regroupées en blocs de compétences (BCC) pour valider le
+                  passage en année supérieure.
+                </p>
+                <p>
+                  Une compétence est validée lorsque la moyenne du bloc
+                  correspondant est au moins égale à 10/20. Pour passer en BUT2,
+                  il faut valider au moins quatre blocs de compétences, avec des
+                  compensations possibles.
+                </p>
+                <p>
+                  Des bonus peuvent être accordés pour l’engagement dans des
+                  projets citoyens, culturels, sportifs ou associatifs, jusqu’à
+                  0,5 point sur chaque moyenne de compétence du semestre.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="row g-4 mt-4">
+            <div class="col-md-6">
+              <div class="info-box">
+                <div class="icon">
+                  <i class="bi bi-briefcase"></i>
+                </div>
+                <h5>Stages en entreprise</h5>
+                <p>
+                  Un stage de 12 semaines se déroule en fin de 2<sup>e</sup>
+                  année et un stage de 14 semaines en fin de 3<sup>e</sup>
+                  année, généralement de mars à juin.
+                </p>
+                <p>
+                  Les stages sont recherchés par l’étudiant, suivis par un
+                  enseignant tuteur, gratifiés, et donnent lieu à un mémoire et
+                  à une soutenance, constituant une première expérience
+                  professionnelle valorisable.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="info-box">
+                <div class="icon">
+                  <i class="bi bi-mortarboard"></i>
+                </div>
+                <h5>Alternance et poursuites</h5>
+                <p>
+                  La 3<sup>e</sup> année peut se faire en alternance (2 semaines
+                  à l’IUT, 2 semaines en entreprise), offrant un salaire et une
+                  immersion plus longue en milieu professionnel.
+                </p>
+                <p>
+                  Après le BUT, les diplômés peuvent s’insérer directement ou
+                  poursuivre en masters d’informatique, MIAGE, écoles
+                  d’ingénieurs ou formations à l’étranger.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    
+      <section id="programme-detaille-but1" class="bg-light">
+        <div class="container">
+          <h2 class="section-title" style="background-color: #009e73">
+            Programme détaillé de BUT 1 Informatique
+          </h2>
+          <p class="section-subtitle">
+            La première année est commune à tous les parcours et se compose de
+            SAÉ (projets) et de ressources R1.01 / R2.01 réparties sur deux
+            semestres.
+          </p>
+
+          <div class="row g-4 mb-4">
+            <div class="col-md-6">
+              <div class="info-box">
+                <div class="icon">
+                  <i class="bi bi-diagram-3"></i>
+                </div>
+                <h5>SAÉ du semestre 1 (S1)</h5>
+                <ul>
+                  <li>S1.01 – Implémentation d’un besoin simple.</li>
+                  <li>S1.02 – Comparaison d’approches algorithmiques.</li>
+                  <li>S1.03 – Installation d’un poste de travail.</li>
+                  <li>S1.04 – Création d’une base de données.</li>
+                  <li>S1.05 – Recueil de besoins et découverte du client.</li>
+                  <li>S1.06 – Environnement économique et durable.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="info-box">
+                <div class="icon">
+                  <i class="bi bi-diagram-2"></i>
+                </div>
+                <h5>SAÉ du semestre 2 (S2)</h5>
+                <ul>
+                  <li>S2.01 – Développement d’application.</li>
+                  <li>S2.02 – Exploration algorithmique.</li>
+                  <li>S2.03 – Installation de services réseau.</li>
+                  <li>S2.04 – Exploitation d’une base de données.</li>
+                  <li>S2.05 – Gestion d’un projet.</li>
+                  <li>S2.06 – Travail d’équipe.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="col-12">
+              <div class="info-box">
+                <div class="icon">
+                  <i class="bi bi-list-check"></i>
+                </div>
+                <h5>Ressources principales de BUT1</h5>
+                <p>
+                  Chaque ressource correspond à un enseignement avec un volume
+                  horaire et participe à une ou plusieurs compétences.
+                </p>
+                <div class="table-responsive">
+                  <table class="table table-sm">
+                    <thead>
+                      <tr>
+                        <th>Ressources</th>
+                        <th>Intitulé</th>
+                        <th>Exemples de contenus</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>R1.01</td>
+                        <td>Initiation au développement</td>
+                        <td>Algorithmique et programmation en C.</td>
+                      </tr>
+                      <tr>
+                        <td>R1.02</td>
+                        <td>Développement d’interfaces web</td>
+                        <td>HTML, CSS, premières pages web.</td>
+                      </tr>
+                      <tr>
+                        <td>R1.03</td>
+                        <td>Introduction à l’architecture</td>
+                        <td>Architecture des ordinateurs.</td>
+                      </tr>
+                      <tr>
+                        <td>R1.04</td>
+                        <td>Introduction aux systèmes</td>
+                        <td>Systèmes d’exploitation et commandes de base.</td>
+                      </tr>
+                      <tr>
+                        <td>R1.05</td>
+                        <td>Introduction aux bases de données</td>
+                        <td>Modèle relationnel, SQL de base.</td>
+                      </tr>
+                      <tr>
+                        <td>R1.06</td>
+                        <td>Mathématiques discrètes</td>
+                        <td>Logique, ensembles, graphes.</td>
+                      </tr>
+                      <tr>
+                        <td>R1.08</td>
+                        <td>Gestion des organisations</td>
+                        <td>Fonctionnement des organisations, gestion.</td>
+                      </tr>
+                      <tr>
+                        <td>R2.01</td>
+                        <td>Développement orienté objet</td>
+                        <td>Programmation objet, classes et objets.</td>
+                      </tr>
+                      <tr>
+                        <td>R2.02</td>
+                        <td>Développement d’applications</td>
+                        <td>Interfaces graphiques utilisateur.</td>
+                      </tr>
+                      <tr>
+                        <td>R2.04 / R2.05</td>
+                        <td>Réseau bas niveau / services réseau</td>
+                        <td>Notions de réseau, protocoles, services.</td>
+                      </tr>
+                      <tr>
+                        <td>R2.06</td>
+                        <td>Exploitation de bases de données</td>
+                        <td>Requêtes SQL avancées, jointures.</td>
+                      </tr>
+                      <tr>
+                        <td>R1.10 / R2.12</td>
+                        <td>Anglais</td>
+                        <td>Communication écrite et orale.</td>
+                      </tr>
+                      <tr>
+                        <td>R1.11 / R2.13</td>
+                        <td>Communication</td>
+                        <td>Prise de parole, supports de présentation.</td>
+                      </tr>
+                      <tr>
+                        <td>R1.12 / R2.14</td>
+                        <td>Projet Personnel et Professionnel</td>
+                        <td>
+                          Construction du projet d’orientation et de carrière.
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p style="font-size: 0.85rem">
+                  Le document de rentrée détaille les volumes horaires et
+                  coefficients de chaque ressource ; ce site en propose un
+                  aperçu lisible pour les futurs étudiants.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+     
+      <section id="programme-detaille-but2">
+        <div class="container">
+          <h2 class="section-title" style="background-color: #1f63de">
+            Programme détaillé de BUT2 Informatique
+          </h2>
+          <p class="section-subtitle">
+            La deuxième année approfondit la programmation, les réseaux et les
+            bases de données, avec plus de projets et un premier stage de 12
+            semaines en fin d’année.
+          </p>
+
+          <div class="row g-4 mb-4">
+            <div class="col-md-6">
+              <div class="info-box">
+                <div class="icon">
+                  <i class="bi bi-diagram-3"></i>
+                </div>
+                <h5>SAÉ du semestre 3 (S3)</h5>
+                <ul>
+                  <li>
+                    Conception et développement d’applications orientées objet.
+                  </li>
+                  <li>
+                    Administration de services réseau pour une petite
+                    organisation.
+                  </li>
+                  <li>Exploitation avancée d’une base de données.</li>
+                  <li>Gestion de projet informatique de taille moyenne.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="info-box">
+                <div class="icon">
+                  <i class="bi bi-diagram-2"></i>
+                </div>
+                <h5>SAÉ du semestre 4 (S4)</h5>
+                <ul>
+                  <li>
+                    Développement d’une application client‑serveur ou web
+                    complète.
+                  </li>
+                  <li>Déploiement et supervision d’infrastructures réseau.</li>
+                  <li>Optimisation et sécurisation d’une base de données.</li>
+                  <li>
+                    Projet pluridisciplinaire préparant au stage de 2<sup
+                      >e</sup
+                    >
+                    année.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="col-12">
+              <div class="info-box">
+                <div class="icon">
+                  <i class="bi bi-list-check"></i>
+                </div>
+                <h5>Ressources principales de BUT2</h5>
+                <p>
+                  Les ressources de BUT2 complètent celles de BUT1 : elles
+                  renforcent la conception objet, les architectures web, les
+                  réseaux et la qualité logicielle.
+                </p>
+                <div class="table-responsive">
+                  <table class="table table-sm">
+                    <thead>
+                      <tr>
+                        <th>Ressources</th>
+                        <th>Intitulé</th>
+                        <th>Exemples de contenus</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>R3.xx</td>
+                        <td>Programmation objet avancée</td>
+                        <td>Patrons de conception, tests unitaires.</td>
+                      </tr>
+                      <tr>
+                        <td>R3.xx</td>
+                        <td>Architectures web</td>
+                        <td>Applications web côté serveur et client.</td>
+                      </tr>
+                      <tr>
+                        <td>R3.xx / R4.xx</td>
+                        <td>Réseaux avancés</td>
+                        <td>Routage, services, sécurité réseau.</td>
+                      </tr>
+                      <tr>
+                        <td>R3.xx / R4.xx</td>
+                        <td>Bases de données avancées</td>
+                        <td>Optimisation, transactions, vues.</td>
+                      </tr>
+                      <tr>
+                        <td>R3.xx</td>
+                        <td>Qualité du développement</td>
+                        <td>Tests, documentation, revues de code.</td>
+                      </tr>
+                      <tr>
+                        <td>R4.xx</td>
+                        <td>Gestion de projet</td>
+                        <td>Méthodologies, planification, suivi.</td>
+                      </tr>
+                      <tr>
+                        <td>R3.xx / R4.xx</td>
+                        <td>Communication / anglais</td>
+                        <td>
+                          Rédaction professionnelle, présentations orales.
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p style="font-size: 0.85rem">
+                  Les ressources exactes (codes, heures, coefficients) sont
+                  précisées dans le programme national du BUT Informatique et
+                  les documents pédagogiques du département.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+     
+      <section id="programme-detaille-but3">
+        <div class="container">
+          <h2 class="section-title" style="background-color: #61158a">
+            Programme détaillé de BUT3 Informatique
+          </h2>
+          <p class="section-subtitle">
+            La troisième année est centrée sur la professionnalisation : projets
+            de grande envergure, spécialisation « Réalisation d’applications »
+            et stage long de 14 semaines ou alternance.
+          </p>
+
+          <!-- SAÉ S5 et S6 (exemple synthétique) -->
+          <div class="row g-4 mb-4">
+            <div class="col-md-6">
+              <div class="info-box">
+                <div class="icon">
+                  <i class="bi bi-diagram-3-fill"></i>
+                </div>
+                <h5>SAÉ du semestre 5 (S5)</h5>
+                <ul>
+                  <li>
+                    Conception et développement d’une application complexe pour
+                    un client réel ou simulé.
+                  </li>
+                  <li>
+                    Mise en œuvre d’architectures web et mobiles modernes.
+                  </li>
+                  <li>
+                    Intégration de contraintes de performance et de sécurité.
+                  </li>
+                  <li>Organisation d’une équipe de développement.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="info-box">
+                <div class="icon">
+                  <i class="bi bi-diagram-2-fill"></i>
+                </div>
+                <h5>SAÉ du semestre 6 (S6)</h5>
+                <ul>
+                  <li>
+                    Projet de fin d’études lié au stage long ou à l’alternance.
+                  </li>
+                  <li>
+                    Analyse de la solution développée et retour d’expérience.
+                  </li>
+                  <li>Préparation de la soutenance devant un jury.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="col-12">
+              <div class="info-box">
+                <div class="icon">
+                  <i class="bi bi-list-task"></i>
+                </div>
+                <h5>Ressources principales de BUT3</h5>
+                <p>
+                  Les ressources de BUT3 complètent le parcours « Réalisation
+                  d’applications » avec un accent sur les technologies avancées
+                  et la préparation à l’insertion professionnelle.
+                </p>
+                <div class="table-responsive">
+                  <table class="table table-sm">
+                    <thead>
+                      <tr>
+                        <th>Ressources</th>
+                        <th>Intitulé</th>
+                        <th>Exemples de contenus</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>R5.xx / R6.xx</td>
+                        <td>Développement avancé</td>
+                        <td>Applications web et mobiles avancées, APIs.</td>
+                      </tr>
+                      <tr>
+                        <td>R5.xx</td>
+                        <td>Programmation système / virtualisation</td>
+                        <td>Processus, threads, conteneurs, VM.</td>
+                      </tr>
+                      <tr>
+                        <td>R5.xx</td>
+                        <td>Visualisation et traitement de données</td>
+                        <td>
+                          Visualisation d’informations, imagerie numérique.
+                        </td>
+                      </tr>
+                      <tr>
+                        <td>R6.xx</td>
+                        <td>Gestion avancée de projet</td>
+                        <td>Méthodes agiles, gestion des risques.</td>
+                      </tr>
+                      <tr>
+                        <td>R5.xx / R6.xx</td>
+                        <td>Communication professionnelle / anglais</td>
+                        <td>Rapports, mémoire, présentations orales.</td>
+                      </tr>
+                      <tr>
+                        <td>Stage / alternance</td>
+                        <td>Expérience longue en entreprise</td>
+                        <td>Mission de 14 semaines minimum ou alternance.</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p style="font-size: 0.85rem">
+                  Le détail complet (codes d’UE, heures, coefficients) figure
+                  dans le programme national du BUT et les documents de 3<sup
+                    >e</sup
+                  >
+                  année du département Informatique.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      <section id="apres-but">
+        <div class="container">
+          <h2 class="section-title" style="background-color: #1f63de">
+            Débouchés
+          </h2>
+          <p class="section-subtitle">
+            Le BUT Informatique d’Arles permet une insertion professionnelle
+            directe ou une poursuite d’études en informatique et disciplines
+            proches.
+          </p>
+
+          <div class="row g-4">
+            <div class="col-md-6">
+              <div class="info-box">
+                <div class="icon">
+                  <i class="bi bi-pc-display"></i>
+                </div>
+                <h5>Métiers visés</h5>
+                <ul>
+                  <li>
+                    Concepteur-développeur d’applications (web, mobile, objets
+                    connectés, jeux vidéo).
+                  </li>
+                  <li>
+                    Développeur d’applications liées à l’imagerie numérique 2D
+                    et 3D.
+                  </li>
+                  <li>Administrateur systèmes, réseaux ou bases de données.</li>
+                  <li>
+                    Testeur, intégrateur, support ou conseil en informatique.
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="info-box">
+                <div class="icon">
+                  <i class="bi bi-mortarboard-fill"></i>
+                </div>
+                <h5>Poursuites d’études</h5>
+                <ul>
+                  <li>Masters en informatique.</li>
+                  <li>Écoles d’ingénieurs publiques ou privées.</li>
+                  <li>
+                    Formations universitaires ou professionnelles à l’étranger.
+                  </li>
+                </ul>
+                <p>
+                  Les stages, projets et éventuelle alternance constituent des
+                  atouts forts pour la poursuite d’études ou l’insertion
+                  professionnelle.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+     
+      <section id="infos-pratiques" class="bg-light">
+        <div class="container">
+          <h2 class="section-title" style="background-color: #33ccff">
+            Infos pratiques
+          </h2>
+          <p class="section-subtitle">
+            Informations utiles pour suivre la formation : ENT, WiFi, emploi du
+            temps, assiduité et candidature.
+          </p>
+
+          <div class="row g-4">
+            <!-- Outils numériques -->
+            <div class="col-md-6">
+              <div class="info-box">
+                <div class="icon">
+                  <i class="bi bi-globe2"></i>
+                </div>
+                <h5>Outils numériques de travail</h5>
+                <p>
+                  L’Environnement Numérique de Travail (ENT) donne accès à
+                  l’emploi du temps, aux cours sur Ametice, aux relevés de notes
+                  et à la messagerie universitaire
+                  <mark>prenom.nom@etu.univ-amu.fr</mark>, utilisée pour toutes
+                  les communications officielles.
+                </p>
+                <p>
+                  Deux réseaux WiFi sont disponibles : le réseau AMU sur les
+                  sites de l’université et le réseau Eduroam, sécurisé et
+                  accessible dans de nombreux établissements, via les
+                  identifiants universitaires.
+                </p>
+                <p>
+                  L’emploi du temps est consultable sur l’ENT; il peut évoluer,
+                  il est donc conseillé de le vérifier régulièrement.
+                </p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="info-box">
+                <div class="icon">
+                  <i class="bi bi-file-earmark-text"></i>
+                </div>
+                <h5>Candidature, assiduité et vie à l’IUT</h5>
+                <p>
+                  L’entrée en BUT Informatique se fait via Parcoursup,Campus
+                  France, principalement pour des bacheliers généraux ou
+                  technologiques, sur étude du dossier (résultats, projet de
+                  formation, activités, etc.).
+                </p>
+                <p>
+                  L’assiduité est obligatoire : les absences injustifiées
+                  entraînent des pénalités pouvant aller jusqu’à 0,1 point par
+                  heure sur chacune des six moyennes de compétences du semestre.
+                </p>
+                <p>
+                  Les salles de cours (CM, TD, TP), le secrétariat et les
+                  bureaux des enseignants se trouvent sur les différents niveaux
+                  du bâtiment ; il est recommandé de garder sa carte d’étudiant
+                  pour badger à l’entrée.
+                </p>
+                <p>
+                  Site de l’IUT d’Aix-Marseille :
+                  <a
+                    class="info-link"
+                    href="https://iut.univ-amu.fr/"
+                    target="_blank"
+                    
+                  >
+                    iut.univ-amu.fr
+                  </a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+   
+    <footer>
+      <div class="container text-center">
+        <p class="mb-1">
+          &copy; 2025 – Site étudiant – DépartementInformatique, IUT
+          d’Aix-Marseille, site d’Arles.
+        </p>
+        <p class="mb-0">
+          Réalisé par Djawad, Mariem et kamis étudiants en BUT 1 à l'IUT
+          d’Aix-Marseille, site d’Arles.
+        </p>
+      </div>
+    </footer>
+    <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
